@@ -899,13 +899,35 @@
         "ETH/USDT": -128.60975899726154,
         "SOL/USDT": -131.83846843828434
       }
+    },
+    {
+      "date": "2026-12-07",
+      "return_pct": 0.0,
+      "buy_hold_return_pct": -0.172568000727924,
+      "fees_cumulative": 3.7253784342000005,
+      "per_coin_cumulative": {
+        "BTC/USDT": -30.91483897,
+        "ETH/USDT": -23.57852085,
+        "SOL/USDT": -15.87419862
+      },
+      "per_trade_cumulative": {
+        "0": -12.40430461,
+        "1": -15.87419862,
+        "2": -18.51053436,
+        "3": -23.57852085
+      },
+      "buy_hold_per_coin_cumulative": {
+        "BTC/USDT": -136.67848389909324,
+        "ETH/USDT": -127.03711777984154,
+        "SOL/USDT": -138.58788793231787
+      }
     }
   ],
   "trade_metrics_method": "Closed trades only for win rate and concentration; net includes terminal valuation. Shares undefined for net <= 0. Fees include modeled terminal liquidation.",
   "track": "r1",
   "start_date": "2026-10-27",
-  "updated_utc": "2026-12-07T08:15:38.239420+00:00",
-  "date": "2026-12-06",
+  "updated_utc": "2026-12-08T10:57:29.037920+00:00",
+  "date": "2026-12-07",
   "status": "active",
   "balance": 929.63244156,
   "profit_pct": -7.036755844000009,
@@ -984,7 +1006,7 @@
   ],
   "max_drawdown_pct": 7.7575017078272746,
   "engine_max_drawdown_pct": 7.0367558440000035,
-  "buy_hold_profit_pct": -40.12702736928006,
+  "buy_hold_profit_pct": -40.23034896112526,
   "buy_hold_pairs": [
     "BTC/USDT",
     "ETH/USDT",
