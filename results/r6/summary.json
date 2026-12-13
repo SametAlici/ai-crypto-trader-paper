@@ -1918,13 +1918,55 @@
         "LINK/USDT": -36.79344651267883,
         "ADA/USDT": -39.658799174242986
       }
+    },
+    {
+      "date": "2026-12-12",
+      "return_pct": 0.0,
+      "buy_hold_return_pct": 0.27456400017462634,
+      "fees_cumulative": 4.560249163500001,
+      "per_coin_cumulative": {
+        "BTC/USDT": -18.29122419,
+        "ETH/USDT": -13.78317475,
+        "BNB/USDT": -10.80782472,
+        "XRP/USDT": 0.0,
+        "SOL/USDT": -9.52257678,
+        "TRX/USDT": -14.64929455,
+        "ZEC/USDT": 1.18415811,
+        "DOGE/USDT": 0.0,
+        "LINK/USDT": -12.35709628,
+        "ADA/USDT": 0.0
+      },
+      "per_trade_cumulative": {
+        "0": -9.29294008,
+        "1": -7.45465508,
+        "2": -10.80782472,
+        "3": -9.52257678,
+        "4": 2.2977577,
+        "5": -14.64929455,
+        "6": -3.0641562,
+        "7": -10.83656911,
+        "8": -13.78317475,
+        "9": -1.11359959
+      },
+      "buy_hold_per_coin_cumulative": {
+        "BTC/USDT": -40.75809594690273,
+        "ETH/USDT": -37.45105492478626,
+        "BNB/USDT": -39.63510695296186,
+        "XRP/USDT": -40.778344361846976,
+        "SOL/USDT": -43.59131502864586,
+        "TRX/USDT": -17.430836138021267,
+        "ZEC/USDT": -42.20746490655313,
+        "DOGE/USDT": -38.995018275056545,
+        "LINK/USDT": -37.69377496091476,
+        "ADA/USDT": -40.43054914483621
+      }
     }
   ],
   "trade_metrics_method": "Closed trades only for win rate and concentration; net includes terminal valuation. Shares undefined for net <= 0. Fees include modeled terminal liquidation.",
   "track": "r6",
   "start_date": "2026-10-27",
-  "updated_utc": "2026-12-12T14:50:12.471938+00:00",
-  "date": "2026-12-11",
+  "updated_utc": "2026-12-13T13:30:22.550339+00:00",
+  "date": "2026-12-12",
   "status": "active",
   "balance": 921.77296684,
   "profit_pct": -7.822703316000002,
@@ -2105,7 +2147,7 @@
   ],
   "max_drawdown_pct": 9.459160897061757,
   "engine_max_drawdown_pct": 7.822703316000002,
-  "buy_hold_profit_pct": -38.06720123376523,
+  "buy_hold_profit_pct": -37.89715606405256,
   "buy_hold_pairs": [
     "BTC/USDT",
     "ETH/USDT",
